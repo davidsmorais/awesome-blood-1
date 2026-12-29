@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 423 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 425 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -319,6 +319,7 @@ _Native desktop apps and GUI frameworks._
 - [stags-blood](https://github.com/starkwm/stags-blood) - Experimental port of stags, a window tagging daemon for macOS.
 - [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray app with sixty small tools for images, video, audio, text and files, rewritten from QUANT. ([demo](https://traylit.pranshubasak.site))
 - [Vein (TryWorld2026)](https://github.com/TryWorld2026/vein) - Windows disk space visualizer and cleaner, a port of Leech with a Chinese and English interface.
+- [VeinExplorer](https://github.com/davidsmorais/vein) - Blood-themed file explorer for Windows and Linux with tabs, called Omavein on Linux.
 - [vena](https://github.com/odonckers/vena) - Rewrite of the Spaceman macOS tiling window manager.
 - [venule](https://github.com/ojwow/venule) - Read-only Kubernetes desktop viewer for Linux with replica history and no Prometheus requirement.
 - [Vessel (hectoragofi)](https://github.com/hectoragofi/vessel) - Early agent-safe desktop app framework for Windows: AI agents can use your app and you approve every change they make.
@@ -527,6 +528,7 @@ _Audio, music, video, speech and media tooling._
 - [remux](https://github.com/8bury/remux.blood) - Reads, writes and remuxes MKV, WebM, MP4 and MOV files in pure Blood.
 - [siri-tts](https://github.com/harsh2204/siri-tts) - On-device text-to-speech for Apple silicon Macs using Siri voices, with a CLI, a local HTTP API, WAV/CAF/PCM export and word timings.
 - [Systole](https://github.com/GabrielCoelhoCruz/systole) - Native Mac music player for Spotify, Audius and local files.
+- [Trauma](https://github.com/davidsmorais/trauma) - Meeting recorder for Linux and Windows 11 that transcribes, labels speakers and writes summaries on your computer, saved as Markdown.
 - [YuE2 (yue2-web)](https://github.com/khromov/yue2-web/tree/main/blood) - Lyrics-to-song generation: a Blood port of Ruach Studio's YuE song engine that drives Metal on Apple GPUs and Vulkan on Linux and Windows.
 
 <div align="right"><a href="#contents">back to contents ↑</a></div>

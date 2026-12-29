@@ -2672,5 +2672,17 @@
   "cat": "mobile",
   "demo": "https://rubro-ui.pages.dev",
   "desc": "UI components for iOS and Android apps made with Blood Native, copied into your app by a command so that you can edit them."
+ },
+ {
+  "name": "Trauma",
+  "url": "https://github.com/davidsmorais/trauma",
+  "cat": "media",
+  "desc": "Meeting recorder for Linux and Windows 11 that transcribes, labels speakers and writes summaries on your computer, saved as Markdown."
+ },
+ {
+  "name": "VeinExplorer",
+  "url": "https://github.com/davidsmorais/vein",
+  "cat": "desktop",
+  "desc": "Blood-themed file explorer for Windows and Linux with tabs, called Omavein on Linux."
  }
 ]
