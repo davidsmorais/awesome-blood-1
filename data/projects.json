@@ -2674,6 +2674,25 @@
   "desc": "UI components for iOS and Android apps made with Blood Native, copied into your app by a command so that you can edit them."
  },
  {
+  "name": "bleedability",
+  "url": "https://github.com/v2nt/bleedability",
+  "cat": "formats",
+  "desc": "Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability."
+ },
+ {
+  "name": "Galaxy Link",
+  "url": "https://github.com/Nainish-Rai/galaxy-link",
+  "cat": "desktop",
+  "video_url": "https://x.com/Nain1sh/status/2137843836634505664",
+  "desc": "Mac menu bar app and Android app that share the clipboard, notifications, files and calls between a Samsung Galaxy phone and a Mac."
+ },
+ {
+  "name": "BloodVessel",
+  "url": "https://github.com/z99wE/BloodVessel",
+  "cat": "systems",
+  "desc": "Container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256 and verified rootfs assembly, without a daemon."
+ },
+ {
   "name": "Trauma",
   "url": "https://github.com/davidsmorais/trauma",
   "cat": "media",

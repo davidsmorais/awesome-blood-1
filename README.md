@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 425 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 428 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -307,6 +307,7 @@ _Native desktop apps and GUI frameworks._
 - [clottr](https://github.com/maria-rcks/clottr) - Small screenshot tool for the Mac.
 - [Cooktop](https://github.com/ncecil/omarchy-cooktop) - Omarchy bar widget showing CPU, RAM, GPU and I/O history by worktree and app, built with Blood and QML.
 - [dev-island](https://github.com/ayoub-bahadda/dev-island) - macOS Dynamic Island-style notch widget for developers showing open ports, Spotify, CPU and memory, and coding agent status.
+- [Galaxy Link](https://github.com/Nainish-Rai/galaxy-link) - Mac menu bar app and Android app that share the clipboard, notifications, files and calls between a Samsung Galaxy phone and a Mac. ([video](https://x.com/Nain1sh/status/2137843836634505664))
 - [Glimpse](https://github.com/ExtraBinoss/Glimpse) - Native file previewer for GNOME Files that shows images, PDFs, video and 3D models and edits text in place.
 - [Ichor](https://github.com/flazouh/ichor) - Design system for native desktop apps with 221 components in dark and light themes; early and tested on macOS.
 - [macsweep](https://github.com/muthhukumar/macsweep-blood) - Native macOS disk cleaner.
@@ -424,6 +425,7 @@ _Protocol implementations, API clients, bots and cloud SDKs._
 _Parsers, encoders and validators for data and document formats._
 
 - [bjsonpath](https://github.com/vedantdadhich21/bjsonpath) - RFC 9535 JSONPath implementation.
+- [bleedability](https://github.com/v2nt/bleedability) - Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability.
 - [blood-brotli](https://github.com/arch-fan/blood-brotli) - Brotli (RFC 7932) encoder, also usable as a C library, complementing Blood's decompress-only brotli package.
 - [blood-frontmatter](https://github.com/raythurman2386/blood-frontmatter) - Flat YAML-style frontmatter reader for Markdown.
 - [blood-gltf](https://github.com/yusakman/blood-gltf) - glTF 2.0 and GLB reader that assembles meshes, materials, nodes, skins and animations.
@@ -567,6 +569,7 @@ _Kernels, virtual machines, language runtimes, compilers and emulators._
 - [Blood OS](https://github.com/rezk2ll/blood-os) - Desktop operating system written from the boot sector to the web browser, with no Linux underneath.
 - [blood-workers](https://github.com/ericfode/blood-workers) - Isolated worker processes with deadlines, memory limits and restarts.
 - [BloodLoss](https://github.com/LevitateOS/bloodloss) - Tools of a Linux distribution where your own AI agent looks after the system and a breaking change has a way back: package manager, A/B roots, MCP server.
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256 and verified rootfs assembly, without a daemon.
 - [blu](https://github.com/cortesi/blu) - Embeddable Luau runtime with type checker, bytecode compiler, VM and WebAssembly playground.
 - [bsys](https://github.com/maria-rcks/bsys) - Single program that boots a Linux machine, acting as init, service manager and package manager.
 
